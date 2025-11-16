@@ -14,11 +14,12 @@ A **Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF)
 
 A Deficiência Intelectual (DI) é caracterizada por limitações significativas no **funcionamento intelectual** (que envolve <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*raciocínio;memória;atenção] -->, resolução de problemas, pensamento abstrato) e no **comportamento adaptativo**. O comportamento adaptativo abrange habilidades <!-- INTERACTIVE_FILL_IN_BLANK: [conceituais|motoras|emocionais] --> (linguagem, leitura, conceitos de dinheiro), <!-- INTERACTIVE_FILL_IN_BLANK: [sociais|cognitivas|físicas] --> (habilidades interpessoais, responsabilidade social, autoestima) e <!-- INTERACTIVE_FILL_IN_BLANK: [práticas|teóricas|abstratas] --> (atividades de vida diária, habilidades ocupacionais). Essas limitações devem se originar durante o período de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*desenvolvimento;envelhecimento;vida adulta] -->. A ênfase atual está na identificação das <!-- INTERACTIVE_FILL_IN_BLANK: [necessidades de suporte|incapacidades permanentes|áreas de genialidade] --> individualizadas. O QI é uma medida de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*funcionamento intelectual;comportamento adaptativo;habilidades sociais] -->.
 
-#   **Barreiras Comuns na Avaliação da DI:**
+#   **Características Comuns na DI:**
     #   **Cognitivas e de Compreensão:** Dificuldade em compreender instruções <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*longas;curtas;visuais] --> e abstratas. A atenção <!-- INTERACTIVE_FILL_IN_BLANK: [sustentada|dividida|seletiva] --> pode ser um desafio. Tarefas que exigem alta velocidade de processamento ou memória de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*trabalho;longo prazo;curto prazo] --> podem subestimar as capacidades. A avaliação deve usar linguagem <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*simples;complexa;técnica] -->.
     #   **Linguísticas e de Comunicação:** O vocabulário pode ser mais limitado, impactando o desempenho em testes verbais. Formas de comunicação <!-- INTERACTIVE_FILL_IN_BLANK: [não verbais|complexas|rápidas] --> podem ser mais eficazes.
     #   **Motivação, Ansiedade e Histórico de Fracasso:** Um histórico de dificuldades pode levar a uma menor <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*motivação;capacidade;necessidade] --> ou maior ansiedade. O efeito "ameaça do estereótipo" pode <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*prejudicar;ajudar;ser neutro] -->.
     #   **Sensibilidade a Fatores Ambientais:** Pessoas com DI podem ser mais sensíveis a distratores. Um ambiente <!-- INTERACTIVE_FILL_IN_BLANK: [acolhedor|caótico|formal] --> é crucial.
+
 #   **Comunicação Inclusiva e Adaptações na Avaliação para DI:**
     #   Utilizar linguagem <!-- INTERACTIVE_FILL_IN_BLANK: [clara e concreta|complexa e técnica|metafórica e irônica] -->, com frases curtas. A concretude ajuda na <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*compreensão;memorização;atenção] -->.
     #   Dividir instruções em passos <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*menores;maiores;complexos] -->. Verificar a compreensão em cada etapa.
@@ -31,10 +32,11 @@ A Deficiência Intelectual (DI) é caracterizada por limitações significativas
 
 O TEA é caracterizado por desafios na comunicação e interação social, e por padrões restritos e repetitivos de comportamento, interesses ou atividades. A heterogeneidade é a <!-- INTERACTIVE_FILL_IN_BLANK: [marca registrada|exceção rara|complicação adicional] --> do TEA. O TEA é um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*espectro;ponto;linha] -->.
 
-#   **Barreiras Comuns na Avaliação do TEA:**
+#   **Características Comuns no TEA:**
     #   **Comunicacionais e Sociais:** Dificuldades com <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*contato visual;articulação da fala;memorização] -->, compreensão de linguagem não <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*literal;formal;simples] --> (ironias, metáforas) e desafios na reciprocidade social. A comunicação no TEA pode ser <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*direta;indireta;ambígua] -->.
     #   **Comportamentais e de Interesses:** Interesses <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*restritos e intensos;amplos e superficiais;flexíveis e adaptáveis] --> (hiperfocos) podem dificultar o engajamento. A necessidade de rotinas pode gerar <!-- INTERACTIVE_FILL_IN_BLANK: [ansiedade ou desregulação|calma e tranquilidade|curiosidade e exploração] --> diante de imprevistos.
     #   **Sensoriais:** Hipo ou hipersensibilidade a estímulos <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*sensoriais;emocionais;cognitivos] --> podem causar sobrecarga. O processamento sensorial é frequentemente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*atípico;típico;uniforme] -->.
+
 #   **Comunicação Inclusiva e Adaptações na Avaliação para TEA:**
     #   **Ambiente Avaliativo:** Criar um ambiente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*previsível;dinâmico;silencioso] -->, estruturado e com bom controle de estímulos. Informar sobre a <!-- INTERACTIVE_FILL_IN_BLANK: [rotina da avaliação|duração exata|dificuldade das tarefas] -->.
     #   **Comunicação do Avaliador:** Utilizar linguagem clara, direta e concreta. Usar <!-- INTERACTIVE_FILL_IN_BLANK: [suportes visuais|apenas comunicação verbal|perguntas abertas] --> (agendas visuais, pistas).
@@ -43,7 +45,7 @@ O TEA é caracterizado por desafios na comunicação e interação social, e por
     #   **Necessidades Sensoriais:** Estar atento e responder às necessidades sensoriais, permitindo o uso de objetos de autorregulação.
     #   **Múltiplas Fontes e Contextos:** Coletar informações de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*múltiplos informantes;só da observação;apenas de testes] --> (pais, professores) e em múltiplos contextos. A observação em ambiente <!-- INTERACTIVE_FILL_IN_BLANK: [natural|clínico|controlado] --> é valiosa.
 
-**3. Deficiência Visual (DV): Avaliação para Além do Olhar**
+**3. Deficiência Visual (DV)**
 
 A DV inclui a cegueira e a baixa visão. A avaliação exige uma mudança da dependência <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*visual;auditiva;tátil] -->.
 
@@ -51,6 +53,7 @@ A DV inclui a cegueira e a baixa visão. A avaliação exige uma mudança da dep
     #   A maioria dos testes tradicionais possui componentes <!-- INTERACTIVE_FILL_IN_BLANK: [predominantemente visuais|exclusivamente auditivos|totalmente táteis] -->.
     #   Tarefas que exigem percepção de detalhes <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*visuais;sonoros;olfativos] -->.
     #   Falta de familiaridade do avaliador com a DV e tecnologias assistivas.
+
 #   **Comunicação Inclusiva e Adaptações na Avaliação para DV:**
     #   **Adaptação de Materiais:** Disponibilizar em formatos acessíveis, como <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*Braille;letras pequenas;descrição verbal] -->, áudio ou com fontes ampliadas. O Braille é um sistema de <!-- INTERACTIVE_FILL_IN_BLANK: [leitura tátil|escuta ampliada|visão residual] -->.
     #   **Descrições Verbais Precisas:** Oferecer descrições claras e objetivas de estímulos visuais.
@@ -59,7 +62,7 @@ A DV inclui a cegueira e a baixa visão. A avaliação exige uma mudança da dep
     #   **Orientação e Mobilidade (O&M) no Setting:** Assegurar que a pessoa se sinta segura e orientada.
     #   **Familiarização Tátil com Materiais:** Permitir que a pessoa explore tátilmente os materiais.
 
-**4. Deficiência Auditiva (DA) / Surdez: Avaliação Respeitando a Diversidade Linguística e Cultural**
+**4. Deficiência Auditiva (DA) / Surdez**
 
 A avaliação deve considerar a modalidade linguística preferencial (Libras, Língua Portuguesa oral ou escrita). A Libras é uma língua <!-- INTERACTIVE_FILL_IN_BLANK: [visual-espacial|oral-auditiva|tátil-gestual] -->.
 
@@ -75,7 +78,7 @@ A avaliação deve considerar a modalidade linguística preferencial (Libras, L�
     #   **Ambiente Físico:** Garantir boa iluminação e ausência de ruídos de fundo.
     #   **Considerar o Impacto Linguístico:** A privação linguística na infância pode influenciar o desenvolvimento <!-- INTERACTIVE_FILL_IN_BLANK: [cognitivo|motor|sensorial] -->.
 
-**5. Deficiência Física/Motora: Avaliação da Cognição Além das Limitações de Movimento**
+**5. Deficiência Física/Motora**
 
 A avaliação deve focar nas habilidades <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*cognitivas e emocionais;apenas motoras;só sensoriais] -->, separando-as das limitações motoras.
 
@@ -89,7 +92,7 @@ A avaliação deve focar nas habilidades <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[
     #   **Tempo e Flexibilidade:** Conceder dilação de tempo e pausas.
     #   **Diferenciação Crucial:** Distinguir entre limitações motoras e dificuldades cognitivas. Não se deve <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*inferir déficit cognitivo;ignorar a limitação motora;simplificar o teste] --> a partir de uma dificuldade motora.
 
-**6. Deficiências Múltiplas: Avaliação Complexa, Individualizada e Funcional**
+**6. Deficiências Múltiplas**
 
 A avaliação de pessoas com Deficiências Múltiplas (DM) é particularmente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*complexa;simples;impossível] --> e exige alta individualização.
 

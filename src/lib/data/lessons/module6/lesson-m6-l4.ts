@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM6L4: Lesson = {
   id: 'm6-l4',
-  title: 'Lição 6.4: Instrumentos e Técnicas de Avaliação Psicológica Adaptados para Pessoas com Deficiência',
+  title: 'Lição 6.4: Métodos e Técnicas de Avaliação Psicológica',
   type: 'interactive',
   audioSrc: '/audio/lesson-m6-l4.mp3',
   content: `
