@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM6L7: Lesson = {
   id: 'm6-l7',
-  title: 'Lição 6.7: Estudo de Caso em Avaliação Psicológicae de Pessoa com Deficiência: Percurso de "Rafael"',
+  title: 'Lição 6.7: Estudo de Caso em Avaliação Psicológica de Pessoa com Deficiência: Percurso de "Rafael"',
   type: 'interactive',
   audioSrc: '/audio/lesson-m6-l7.mp3',
   content: `
