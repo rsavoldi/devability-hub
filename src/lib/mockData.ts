@@ -59,7 +59,7 @@ export const mockAchievements: Achievement[] = achievementsData;
 export const mockRoadmapData: RoadmapStep[] = [
   {
     id: 'trilha1',
-    title: 'Desenvolvimento Físico, Cognitivo, Social e Afetivo de crianças e adolescentes com deficiência.',
+    title: 'Desenvolvimento de crianças e adolescentes com deficiência.',
     order: 1,
     emoji: '🧒🏾', 
     description: 'Explore o desenvolvimento integral de crianças e adolescentes com deficiência em suas múltiplas dimensões: física, cognitiva, social e afetiva, e as intervenções que promovem seu bem-estar e inclusão.',
@@ -77,7 +77,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha2',
-    title: 'Pessoas Adultas com Deficiência: Desenvolvimento, Direitos e Perspectivas.',
+    title: 'Desenvolvimento, direitos e perspectivas de pessoas adultas com deficiência.',
     order: 2,
     emoji: '👩‍🦰', 
     description: 'Compreenda as particularidades do desenvolvimento de adultos e idosos com deficiência, abordando aspectos físicos, cognitivos, sociais e afetivos ao longo do envelhecimento.',
@@ -95,7 +95,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha3',
-    title: 'Modelos de intervenção para o favorecimento do desenvolvimento de pessoas com deficiência.',
+    title: 'Modelos de intervenção para o desenvolvimento de pessoas com deficiência.',
     order: 3,
     emoji: '🧩', 
     description: 'Conheça e analise diferentes modelos de intervenção que visam promover o desenvolvimento e a inclusão de pessoas com deficiência em diversos contextos.',
@@ -113,7 +113,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha4',
-    title: 'Principais abordagens teóricas relativas ao desenvolvimento da pessoa com deficiência.',
+    title: 'Principais abordagens teóricas sobre o desenvolvimento de pessoas com deficiência.',
     order: 4,
     emoji: '📚', 
     description: 'Aprofunde-se nas principais teorias que fundamentam a compreensão do desenvolvimento de pessoas com deficiência, desde perspectivas clássicas até contemporâneas.',
@@ -131,7 +131,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha5',
-    title: 'Contribuições da neuropsicologia para a compreensão dos fenômenos desenvolvimentais da Pessoa com Deficiência.',
+    title: 'Contribuições da neuropsicologia para a compreensão do desenvolvimento de pessoas com deficiência.',
     order: 5,
     emoji: '🧠', 
     description: 'Descubra como a neuropsicologia contribui para entender os processos de desenvolvimento, as funções cognitivas e os comportamentos em pessoas com deficiência.',
@@ -149,7 +149,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha6',
-    title: 'Fundamentos da Avaliação Psicológica e do Psicodiagnóstico da pessoa com deficiência.',
+    title: 'Fundamentos da avaliação psicológica e psicodiagnóstico de pessoas com deficiência.',
     order: 6,
     emoji: '📋', 
     description: 'Estude os fundamentos da avaliação psicológica e do psicodiagnóstico aplicados a pessoas com deficiência, considerando suas especificidades, instrumentos e ética.',
@@ -167,13 +167,13 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha7',
-    title: 'Pesquisa com pessoas com deficiência: Tópicos, Métodos e Ética.',
+    title: 'Pesquisa sobre temas relacionados à deficiência: Tópicos, Métodos e Ética.',
     order: 7,
     emoji: '🔍', 
     description: 'Explore temas de pesquisa, métodos de coleta e análise de dados (qualitativos, quantitativos e mistos), e as considerações éticas envolvidas na investigação científica sobre deficiência.',
     modules: [{
       id: 'mod-trilha7-0',
-      title: 'Pesquisa Científica com Pessoas com Deficiência: Métodos e Ética',
+      title: 'Pesquisa Científica em Deficiência: Métodos e Ética',
       order: 7,
       lessons: module7Lessons,
       exercises: module7Exercises,
@@ -203,7 +203,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha9',
-    title: 'Políticas e processos de inclusão da pessoa com deficiência nos contextos educacionais, laborais e sociais.',
+    title: 'Políticas e processos de inclusão da pessoa com deficiência.',
     order: 9,
     emoji: '🏛️', 
     description: 'Conheça as políticas e os processos que visam a inclusão de pessoas com deficiência em diversos contextos, como educação, trabalho e sociedade.',
@@ -221,7 +221,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha10',
-    title: 'Debates contemporâneos sobre processos de inclusão: desenho universal, neurodivergências, tecnologias assistivas e deficiência oculta.',
+    title: 'Debates contemporâneos sobre processos de inclusão.',
     order: 10,
     emoji: '🌈', 
     description: 'Participe de debates atuais sobre inclusão, abordando temas como desenho universal, neurodivergência, tecnologias assistivas e deficiências ocultas.',
@@ -239,7 +239,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha11',
-    title: 'Acesso, permanência e participação de pessoas com deficiência no Ensino Superior.',
+    title: 'Inclusão de pessoas com deficiência no Ensino Superior.',
     order: 11,
     emoji: '🎓', 
     description: 'Discuta os desafios e os progressos relacionados ao acesso, permanência e participação de pessoas com deficiência no ensino superior.',
@@ -257,7 +257,7 @@ export const mockRoadmapData: RoadmapStep[] = [
   },
   {
     id: 'trilha12',
-    title: 'Envelhecimento humano, funcionalidade, autonomia e qualidade de vida de pessoas idosas com deficiência e combate ao etarismo.',
+    title: 'Envelhecimento humano e a pessoa idosa com deficiência.',
     order: 12,
     emoji: '🧓🏽', 
     description: 'Aborde o envelhecimento humano, funcionalidade, autonomia, qualidade de vida de pessoas idosas (incluindo aquelas com deficiência) e estratégias de combate ao etarismo.',
@@ -450,3 +450,5 @@ if (mockRoadmapData.length > 0 && mockRoadmapData.every(t => t.isCompleted)) {
         }
     }
 }
+
+    
