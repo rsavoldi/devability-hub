@@ -3,6 +3,8 @@
 
 import { AppHeader } from "@/components/layout/AppHeader";
 import { AppFooter } from "@/components/layout/AppFooter";
+import { AuthProvider } from "@/contexts/AuthContext";
+import { LessonUiProvider } from "@/contexts/LessonUiContext";
 
 export default function MainLayout({
   children,

@@ -1,4 +1,6 @@
+
 // src/app/(auth)/layout.tsx
+import { LessonUiProvider } from '@/contexts/LessonUiContext';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -14,7 +16,7 @@ export default function AuthLayout({
   return (
     <div className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-br from-primary/10 via-background to-secondary/10 p-4">
       <main className="w-full max-w-md">
-        {children}
+          {children}
       </main>
       <footer className="mt-8 text-center text-sm text-muted-foreground">
         <p>&copy; {new Date().getFullYear()} DevAbility Hub. Todos os direitos reservados.</p>
