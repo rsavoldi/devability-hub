@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM11L5: Lesson = {
   id: 'm11-l5',
-  title: 'Lição 11.5: Experiências Inovadoras no Ensino Superior Inclusivo',
+  title: 'Lição 11.5: Experiências Inovadoras de Inclusão no Ensino Superior',
   type: 'interactive',
   content: `
 Enquanto as lições anteriores abordaram os desafios no acesso, permanência e participação, é fundamental reconhecer que diversas Instituições de Ensino Superior (IES) no Brasil e no mundo têm se destacado no desenvolvimento de **práticas inovadoras** e **experiências exitosas** para promover a <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*inclusão;padronização;competição] --> de pessoas com deficiência. Essas iniciativas não são meras obrigações <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*legais;opcionais;impossíveis] -->, mas refletem um compromisso <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*genuíno;superficial;forçado] --> com a equidade, a diversidade e a valorização do potencial de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*todos os estudantes;apenas alguns;estudantes sem deficiência] -->, servindo como inspiração e modelos adaptáveis. A inclusão ativa <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*valoriza a diversidade;gera barreiras;diminui o nível] --> da comunidade acadêmica e é um <!-- INTERACTIVE_FILL_IN_BLANK: [processo contínuo|objetivo finalizado|requisito burocrático] -->.
@@ -44,7 +44,7 @@ A sustentabilidade das ações inclusivas depende de um compromisso instituciona
 Essas práticas inovadoras, embora não sejam modelos <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*fixos;perfeitos;únicos] --> e possam ser adaptadas, compartilham o princípio da participação <!-- INTERACTIVE_FILL_IN_BLANK: [ativa de estudantes|passiva dos estudantes|exclusiva de especialistas] --> com deficiência em seu planejamento e avaliação. Elas demonstram que a inclusão no ensino superior não é apenas um ideal, mas um processo <!-- INTERACTIVE_FILL_IN_BLANK: [contínuo e dinâmico|finalizado e estático|rápido e simples] --> que exige <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*criatividade e compromisso;recursos ilimitados;intervenção governamental] --> de toda a comunidade universitária. O objetivo final é uma instituição <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*verdadeiramente para todos;apenas para os melhores;exclusivamente para minorias] -->, que celebre a <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*diversidade;uniformidade;excelência] --> como um valor.
 `,
   estimatedTime: '25-35 mins',
-  coverImage: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjaGFsbGVuZ2VzfGVufDB8fHx8MTcyMDU3MjM3N3ww&ixlib.rb-4.0.3&q=80&w=1080',
+  coverImage: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjaGFsbGVuZ2VzfGVufDB8fHx8MTcyMDU3MjM3N3ww&ixlib=rb-4.0.3&q=80&w=1080',
   aiHint: 'boas práticas universidade inclusão exemplos programas acessibilidade',
   references: [
     "Brasil. (2005). Programa Incluir – Acessibilidade na Educação Superior. Ministério da Educação. <a href='http://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-modalidades-especializadas-de-educacao/programa-incluir' target='_blank' rel='noopener noreferrer' class='hover:text-primary hover:underline'>Disponível aqui</a>",

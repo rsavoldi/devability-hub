@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM9L3: Lesson = {
   id: 'm9-l3',
-  title: 'Lição 9.3: Políticas e Processos de Inclusão Laboral da Pessoa com Deficiência: Direitos, Desafios Estruturais e Práticas Emancipatórias',
+  title: 'Lição 9.3: Políticas e Processos de Inclusão Laboral de Pessoas com Deficiência: Direitos, Desafios e Práticas Emancipatórias',
   type: 'interactive',
   content: `
 A **inclusão laboral** de pessoas com deficiência é um componente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*vital;opcional;secundário] --> para sua cidadania <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*plena;parcial;limitada] -->, autonomia financeira e desenvolvimento pessoal. Transcende a mera obtenção de um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*emprego;benefício;subsídio] -->, abarcando o direito a um trabalho <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*digno;simples;voluntário] -->, em igualdade de <!-- INTERACTIVE_FILL_IN_BLANK: [condições e oportunidades|expectativas e resultados|recursos e salários] -->. O trabalho é um espaço de realização <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*pessoal;apenas financeira;só social] -->, de construção de identidade <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*profissional;familiar;cultural] --> e de contribuição <!-- INTERACTIVE_FILL_IN_BLANK: [social e econômica|apenas individual|só para a empresa] -->. A luta por essa inclusão é uma luta contra o <!-- INTERACTIVE_FILL_IN_BLANK: [capacitismo no trabalho|meritocratismo exacerbado|assistencialismo estatal] -->, que historicamente subestimou e excluiu pessoas com deficiência de oportunidades de emprego <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*significativas;quaisquer;bem remuneradas] -->.

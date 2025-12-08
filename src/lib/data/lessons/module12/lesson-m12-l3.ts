@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM12L3: Lesson = {
   id: 'm12-l3',
-  title: 'Lição 12.3: Envelhecimento e Deficiência - Desafios Específicos',
+  title: 'Lição 12.3: Envelhecer com Deficiência e Adquirir Deficiência ao Envelhecer: Desafios Específicos',
   type: 'interactive',
   content: `
 A intersecção entre envelhecimento e deficiência é um campo <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*complexo e em crescimento;simples e estagnado;raro e pouco estudado] -->, crucial para a formulação de políticas públicas. A relação entre essas duas dimensões pode ser abordada sob duas perspectivas centrais: a experiência de **"envelhecer com deficiência"** e a de **"envelhecer em deficiência"**. Ambas as trajetórias apresentam desafios <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*singulares;idênticos;mínimos] -->, mas também pontos de <!-- INTERACTIVE_FILL_IN_BLANK: [convergência|divergência absoluta|nenhuma relação] --> que exigem uma compreensão aprofundada. A velhice e a deficiência são <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*interligadas;independentes;excludentes] --> e sua combinação pode gerar necessidades <!-- INTERACTIVE_FILL_IN_BLANK: [específicas e ampliadas|reduzidas e simplificadas|inalteradas e padronizadas] -->.
@@ -19,7 +19,7 @@ Muitas dessas pessoas enfrentam o que é conhecido como **"envelhecimento precoc
 
 Este "envelhecimento acelerado" é influenciado por <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*diversos fatores;apenas genéticos;só ambientais] -->: os efeitos da condição primária, o acúmulo de complicações secundárias e o esforço físico aumentado. A dificuldade em acessar serviços preventivos pode <!-- INTERACTIVE_FILL_IN_BLANK: [acelerar o envelhecimento|retardar o envelhecimento|não ter impacto] -->.
 
-Um conceito chave é a "<!-- INTERACTIVE_FILL_IN_BLANK: [Cascata de limitações|Escada de progressão|Platô de estabilidade] -->", que descreve como uma limitação inicial pode levar a <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*outras complicações;uma melhora espontânea;nenhuma consequência] -->, acelerando um ciclo de declínio. O combate a essa cascata exige intervenções <!-- INTERACTIVE_FILL_IN_BLANK: [preventivas e proativas|paliativas e reativas|focadas na condição primária] -->.
+Um conceito chave é a "**cascata de limitações**", que descreve como uma limitação inicial pode levar a <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*outras complicações;uma melhora espontânea;nenhuma consequência] -->, acelerando um ciclo de declínio. O combate a essa cascata exige intervenções <!-- INTERACTIVE_FILL_IN_BLANK: [preventivas e proativas|paliativas e reativas|focadas na condição primária] -->.
 
 **2. "Envelhecer em Deficiência": O Surgimento de Limitações na Velhice**
 
@@ -31,7 +31,7 @@ As deficiências mais comuns que emergem com o envelhecimento incluem:
 #   **Deficiências Cognitivas:** A prevalência de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*demências;ansiedade;esquizofrenia] -->, como a **Doença de Alzheimer**, aumenta com a idade, afetando a <!-- INTERACTIVE_FILL_IN_BLANK: [independência|força física|audição] -->. O Alzheimer é uma forma de <!-- INTERACTIVE_FILL_IN_BLANK: [demência|doença cardiovascular|transtorno de ansiedade] -->.
 #   **Deficiências Múltiplas:** É <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*muito comum;extremamente raro;impossível] --> que idosos apresentem múltiplas deficiências, frequentemente associadas à **multimorbidade**.
 
-O surgimento de uma deficiência na velhice pode <!-- INTERACTIVE_FILL_IN_BLANK: [amplificar o impacto psicossocial|minimizar a percepção|facilitar a adaptação] -->, exigindo um processo de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*luto e readaptação;negação e revolta;aceitação imediata] -->, não apenas para o indivíduo, mas também para sua <!-- INTERACTIVE_FILL_IN_BLANK: [família e rede de apoio|equipe médica|comunidade religiosa] -->.
+Adquirir uma deficiência tardiamente pode <!-- INTERACTIVE_FILL_IN_BLANK: [amplificar o impacto|minimizar a percepção|facilitar a adaptação] --> psicossocial da nova condição, exigindo um processo de <!-- INTERACTIVE_FILL_IN_BLANK: [luto e readaptação|negação e isolamento|conformismo passivo] -->. O suporte psicossocial é <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*crucial;opcional;desnecessário] -->.
 
 **3. Desafios Comuns a Ambas as Trajetórias (Envelhecer com e em Deficiência):**
 

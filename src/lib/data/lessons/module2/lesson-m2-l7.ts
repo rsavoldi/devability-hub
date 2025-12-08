@@ -1,9 +1,8 @@
-
 import type { Lesson } from '@/lib/types';
 
 export const lessonM2L7: Lesson = {
   id: 'm2-l7',
-  title: 'Lição 2.7: Pessoas Adultas com Deficiência e a Perspectiva do Envelhecimento: Direitos, Desafios e Potencialidades',
+  title: 'Lição 2.7: O Envelhecimento de Pessoas com Deficiência: Direitos, Desafios e Potencialidades',
   type: 'interactive',
   content: `
 O **envelhecimento** é uma etapa inerente, complexa e multifacetada do ciclo vital <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*humano;animal;vegetal] -->, um processo contínuo de transformações biológicas, psicológicas e sociais que também é vivenciado por **pessoas com deficiência**. Contudo, essa experiência pode apresentar particularidades significativas, exigindo um olhar atento, crítico e <!-- INTERACTIVE_FILL_IN_BLANK: [interseccional|simplista|médico] --> para as complexas interações entre a deficiência (seja ela preexistente ou adquirida), o processo de envelhecimento em si, e os contextos sociais, culturais, econômicos e políticos que os cercam e os moldam. O envelhecimento é um processo <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*universal;opcional;reversível] -->.
@@ -40,7 +39,7 @@ O envelhecimento é um fator de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*risco;pr
 
 #   **Deficiências Sensoriais:** A **presbiacusia** (perda auditiva) e condições visuais como catarata, glaucoma e DMRI são <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*muito comuns;raras;evitáveis] -->. A presbiacusia é a perda de <!-- INTERACTIVE_FILL_IN_BLANK: [audição|visão|paladar] -->. A catarata causa <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*visão turva;perda auditiva;dor articular] -->.
 #   **Deficiências Motoras:** Podem surgir de osteoartrite, osteoporose, AVC, Parkinson, e **sarcopenia** (perda de <!-- INTERACTIVE_FILL_IN_BLANK: [massa muscular|densidade óssea|acuidade visual] -->). Parkinson afeta o <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*movimento;raciocínio;humor] -->.
-#   **Deficiências Cognitivas:** Prevalência de quadros demenciais, como **Doença de Alzheimer**, aumenta com a idade, afetando <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*memória;audição;motricidade] -->. O Alzheimer é uma forma de <!-- INTERACTIVE_FILL_IN_BLANK: [demência|doença cardiovascular|transtorno de ansiedade] -->.
+#   **Deficiências Cognitivas:** Prevalência de quadros demenciais, como **Doença de Alzheimer**, aumenta com a idade, afetando a <!-- INTERACTIVE_FILL_IN_BLANK: [independência|força física|audição] -->. O Alzheimer é uma forma de <!-- INTERACTIVE_FILL_IN_BLANK: [demência|doença cardiovascular|transtorno de ansiedade] -->.
 
 Adquirir uma deficiência tardiamente pode <!-- INTERACTIVE_FILL_IN_BLANK: [amplificar o impacto|minimizar a percepção|facilitar a adaptação] --> psicossocial da nova condição, exigindo um processo de <!-- INTERACTIVE_FILL_IN_BLANK: [luto e readaptação|negação e isolamento|conformismo passivo] -->. O suporte psicossocial é <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*crucial;opcional;desnecessário] -->.
 

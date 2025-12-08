@@ -20,11 +20,12 @@ import { useIsMobile } from "@/hooks/use-mobile";
 import { ChatbotDialog } from "@/components/chatbot/ChatbotDialog";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/contexts/AuthContext";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import { useLessonUi } from "@/contexts/LessonUiContext";
 import { Progress } from "../ui/progress";
 import { useToast } from "@/hooks/use-toast";
 import { RestoreProgressDialog } from "./RestoreProgressDialog";
+import { useEffect } from "react";
 
 
 const mainNavItems: NavItem[] = [
@@ -43,9 +44,19 @@ export function AppHeader() {
   const isMobile = useIsMobile();
   const { userProfile, signOutFirebase, clearCurrentUserProgress, saveManualBackup } = useAuth();
   const router = useRouter();
+  const pathname = usePathname();
   const lessonUi = useLessonUi();
   const { toast } = useToast();
   const { currentUser, authStatus } = useAuth();
+
+  // Limpa o contexto da lição se não estivermos em uma página de lição
+  useEffect(() => {
+    if (!pathname.startsWith('/lessons/m')) {
+      if (lessonUi.lessonId !== null) {
+        lessonUi.setLessonData(null, null, null, 0, []);
+      }
+    }
+  }, [pathname, lessonUi]);
 
   const handleClearProgress = () => {
     clearCurrentUserProgress();

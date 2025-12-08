@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM9L5: Lesson = {
   id: 'm9-l5',
-  title: 'Lição 9.5: O Papel da Família, da Comunidade e do Estado na Construção da Inclusão Efetiva: Responsabilidades Compartilhadas e Sinergias Necessárias',
+  title: 'Lição 9.5: O Papel da Família, da Comunidade e do Estado na Construção da Inclusão Efetiva de Pessoas com Deficiência: Responsabilidades Compartilhadas e Sinergias Necessárias',
   type: 'interactive',
   content: `
 A inclusão efetiva de pessoas com deficiência não é uma tarefa <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*isolada;simples;rápida] -->, nem responsabilidade de um único ator social. É uma **responsabilidade compartilhada**, um empreendimento <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*coletivo;individual;estatal] --> que exige a <!-- INTERACTIVE_FILL_IN_BLANK: [articulação sinérgica|competição acirrada|hierarquia rígida] --> entre diferentes atores: a família, a comunidade e o Estado. Cada um desempenha papéis <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*específicos;idênticos;opostos] -->, mas intrinsecamente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*complementares;conflitantes;isolados] -->. Inspirados no modelo bioecológico de Bronfenbrenner, entendemos que o desenvolvimento ocorre através de interações <!-- INTERACTIVE_FILL_IN_BLANK: [recíprocas e progressivas|unilaterais e estáticas|aleatórias e caóticas] --> com múltiplos contextos. A inclusão bem-sucedida depende da <!-- INTERACTIVE_FILL_IN_BLANK: [sinergia e colaboração|competição e individualismo|hierarquia e controle] --> entre esses atores e do combate ao <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*capacitismo;fatalismo;reducionismo] -->. A inclusão é uma <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*tarefa de todos;missão impossível;responsabilidade única] -->.
@@ -54,7 +54,7 @@ O Estado tem a responsabilidade <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*primordi
 Os papéis da família, da comunidade e do Estado são interdependentes e devem operar em **articulação sinérgica**. A falha de um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*sobrecarrega;alivia;compensa] --> os outros. O **protagonismo das próprias pessoas com deficiência** deve ser central. O lema "**Nada sobre nós, sem nós**" reconhece as pessoas com deficiência como <!-- INTERACTIVE_FILL_IN_BLANK: [agentes ativos e especialistas|pacientes passivos|meros beneficiários] --> na construção de uma sociedade mais <!-- INTERACTIVE_FILL_IN_BLANK: [justa e inclusiva|eficiente e competitiva|segura e controlada] -->. A inclusão é uma <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*conquista coletiva;dádiva estatal;caridade familiar] -->.
 `,
   estimatedTime: '13-16 mins', 
-  coverImage: 'public/images/Dev9.1.png',
+  coverImage: '/images/Dev9.1.png',
   aiHint: 'inclusão família comunidade Estado direitos políticas públicas responsabilidade compartilhada Bronfenbrenner', // Adicionado mais termos
   references: [
     "Aranha, M. S. F. (2001). Paradigmas da relação da sociedade com as pessoas com deficiência. *Revista do Ministério Público do Trabalho, 11*(21), 160-173. <a href='https://periodicos.pgt.mpt.mp.br/revista_mpt/article/view/1016' target='_blank' rel='noopener noreferrer' class='hover:text-primary hover:underline'>Disponível aqui</a>.",

@@ -26,7 +26,7 @@ A luta pela inclusão é, intrinsecamente, uma luta contra o **capacitismo** e p
 Compreender esses fundamentos é o primeiro passo para construir práticas e políticas verdadeiramente inclusivas. A inclusão não é um favor, mas um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*direito humano;alto custo;tarefa de especialistas] --> e um processo contínuo de <!-- INTERACTIVE_FILL_IN_BLANK: [transformação social|adaptação individual|manutenção do status quo] -->. A luta pela inclusão é <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*permanente;finalizada;desnecessária] -->.
 `,
   estimatedTime: '14-17 mins', 
-  coverImage: 'public/images/Dev9.1.png',
+  coverImage: '/images/Dev9.1.png',
   aiHint: 'inclusão direitos humanos legislação deficiência CDPD LBI paradigma de suportes acessibilidade capacitismo interseccionalidade equidade autonomia participação', // Adicionado mais termos
   references: [
     "Akotirene, C. (2019). *Interseccionalidade*. Pólen.",

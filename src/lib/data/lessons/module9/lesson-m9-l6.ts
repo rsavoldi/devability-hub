@@ -2,10 +2,10 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM9L6: Lesson = {
   id: 'm9-l6',
-  title: 'Lição 9.6: Desafios Persistentes e Perspectivas Futuras para a Efetivação da Inclusão: Rumo a uma Sociedade Emancipatória',
+  title: 'Lição 9.6: Desafios Persistentes e Perspectivas Futuras para a Efetivação da Inclusão de Pessoas com Deficiência',
   type: 'interactive',
   content: `
-A trajetória rumo a uma sociedade <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*inclusiva;excludente;seletiva] -->, que garanta a participação <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*plena;parcial;limitada] --> de todas as pessoas, ainda enfrenta **desafios persistentes**, complexos e multifacetados. Ao mesmo tempo, vislumbram-se **perspectivas futuras promissoras**, impulsionadas por novas <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*tecnologias;ideologias;dificuldades] -->, pela maior <!-- INTERACTIVE_FILL_IN_BLANK: [conscientização social|apatia generalizada|resistência política] --> e pelo fortalecimento dos movimentos de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*direitos humanos;privilégios setoriais;interesses econômicos] -->. A inclusão não é um destino <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*final;inicial;utópico] -->, mas um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*processo contínuo;objetivo alcançado;ideal inatingível] --> de transformação social, cultural e <!-- INTERACTIVE_FILL_IN_BLANK: [econômica|apenas individual|só familiar] -->. A inclusão requer <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*ação constante;espera paciente;desistência fácil] -->.
+A trajetória rumo a uma sociedade verdadeiramente <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*inclusiva;excludente;seletiva] -->, que garanta a participação <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*plena;parcial;limitada] --> de todas as pessoas, ainda enfrenta **desafios persistentes**, complexos e multifacetados. Ao mesmo tempo, vislumbram-se **perspectivas futuras promissoras**, impulsionadas por novas <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*tecnologias;ideologias;dificuldades] -->, pela maior <!-- INTERACTIVE_FILL_IN_BLANK: [conscientização social|apatia generalizada|resistência política] --> e pelo fortalecimento dos movimentos de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*direitos humanos;privilégios setoriais;interesses econômicos] -->. A inclusão não é um destino <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*final;inicial;utópico] -->, mas um <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*processo contínuo;objetivo alcançado;ideal inatingível] --> de transformação social, cultural e <!-- INTERACTIVE_FILL_IN_BLANK: [econômica|apenas individual|só familiar] -->. A inclusão requer <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*ação constante;espera paciente;desistência fácil] -->.
 
 **1. Principais Desafios Atuais para a Efetivação da Inclusão: Barreiras Estruturais e Atitudinais**
 
@@ -44,7 +44,7 @@ Apesar dos desafios, há um horizonte de possibilidades.
 O futuro da inclusão dependerá de nossa capacidade coletiva de enfrentar os desafios com <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*compromisso;paciência;recursos] -->, <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*criatividade;resignação;conformismo] --> e <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*colaboração;competição;isolamento] -->. É um caminho que exige persistência e a convicção de que uma sociedade que inclui a todos é mais <!-- INTERACTIVE_FILL_IN_BLANK: [justa, rica e humana|eficiente e competitiva|simples e controlada] -->. O protagonismo das pessoas com deficiência é a força motriz dessa transformação. A inclusão é uma <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*luta;dádiva;concessão] -->.
 `,
   estimatedTime: '13-16 mins', 
-  coverImage: 'public/images/Dev9.1.png',
+  coverImage: '/images/Dev9.1.png',
   aiHint: 'inclusão futuro desafios perspectivas direitos humanos tecnologia neurodiversidade interseccionalidade protagonismo',
   references: [
     "Ainscow, M. (2020). Promoting inclusion and equity in education: lessons from international experiences. *Nordic Journal of Studies in Educational Policy, 6*(1), 7-16. <a href='https://doi.org/10.1080/20020317.2020.1729587' target='_blank' rel='noopener noreferrer' class='hover:text-primary hover:underline'>Link</a>",

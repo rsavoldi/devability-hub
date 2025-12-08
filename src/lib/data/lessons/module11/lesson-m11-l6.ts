@@ -2,7 +2,7 @@ import type { Lesson } from '@/lib/types';
 
 export const lessonM11L6: Lesson = {
   id: 'm11-l6',
-  title: 'Lição 11.6: Perspectivas Futuras e Agenda de Pesquisa para Inclusão no Ensino Superior',
+  title: 'Lição 11.6: Perspectivas Futuras e Agenda de Pesquisa para a Inclusão de Pessoas com Deficiência no Ensino Superior',
   type: 'interactive',
   content: `
 O campo da inclusão de pessoas com deficiência no ensino superior está em um processo contínuo de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*evolução e aprimoramento;estagnação e retrocesso;finalização e consolidação] -->. Olhar para as **perspectivas futuras** e estabelecer uma **agenda de pesquisa** robusta são passos essenciais para consolidar uma educação superior verdadeiramente <!-- INTERACTIVE_FILL_IN_BLANK: [equitativa, acessível e de qualidade|seletiva, padronizada e de excelência|rápida, barata e com foco em resultados] -->. A inclusão é um processo <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*contínuo;finalizado;estático] --> que exige constante inovação e <!-- INTERACTIVE_FILL_IN_BLANK: [transformação|manutenção|simplificação] -->.
@@ -39,7 +39,8 @@ Para que as perspectivas promissoras se concretizem, é imperativo que a agenda 
 
 #   **Modelos Efetivos de Colaboração:** Quais são os modelos mais eficazes de articulação <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*intersetorial;intrassetorial;individual] --> e interinstitucional (entre diferentes setores da IES, e com educação básica, outras IES, sociedade civil) para garantir a <!-- INTERACTIVE_FILL_IN_BLANK: [transição, permanência e inserção|seleção, competição e formação|padronização e eficiência] --> qualificada no mercado de trabalho? Como medir o <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*impacto real;custo-benefício;número de parcerias] --> dessas colaborações?
 
-O futuro da inclusão no ensino superior não é apenas uma questão de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*conformidade legal;boa vontade;investimento financeiro] -->, mas uma oportunidade de construir instituições mais ricas, inovadoras e <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*justas;eficientes;tradicionais] -->. Isso depende de abordagens inovadoras, baseadas em <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*evidências;opiniões;recursos] -->, e alinhadas com os princípios dos direitos humanos, da equidade e da valorização plena da <!-- INTERACTIVE_FILL_IN_BLANK: [diversidade|uniformidade|competição] --> humana como um motor de desenvolvimento <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*social e acadêmico;apenas social;exclusivamente econômico] -->.`,
+O futuro da inclusão no ensino superior não é apenas uma questão de <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*conformidade legal;boa vontade;investimento financeiro] -->, mas uma oportunidade de construir instituições mais ricas, inovadoras e <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*justas;eficientes;tradicionais] -->. Isso depende de abordagens inovadoras, baseadas em <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*evidências;opiniões;recursos] -->, e alinhadas com os princípios dos direitos humanos, da equidade e da valorização plena da <!-- INTERACTIVE_FILL_IN_BLANK: [diversidade|uniformidade|competição] --> humana como um motor de desenvolvimento <!-- INTERACTIVE_WORD_CHOICE: OPTIONS=[*social e acadêmico;apenas social;exclusivamente econômico] -->.
+`,
   estimatedTime: '25-35 mins',
   coverImage: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjaGFsbGVuZ2VzfGVufDB8fHx8MTcyMDU3MjM3N3ww&ixlib=rb-4.0.3&q=80&w=1080',
   aiHint: 'futuro pesquisa universidade inclusão DUA tecnologia interseccionalidade',
