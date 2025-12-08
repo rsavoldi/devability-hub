@@ -96,7 +96,7 @@ export const mockRoadmapData: RoadmapStep[] = [
     description: 'Conheça e analise diferentes modelos de intervenção que visam promover o desenvolvimento e a inclusão de pessoas com deficiência em diversos contextos.',
     modules: [{
       id: 'mod-trilha3-0',
-      title: 'Explorando Modelos de Intervenção em Deficiência',
+      title: 'Explorando Modelos de Intervenção em Pessoas com Deficiência',
       order: 3,
       lessons: module3Lessons, 
       exercises: module3Exercises, 
@@ -114,7 +114,7 @@ export const mockRoadmapData: RoadmapStep[] = [
     description: 'Aprofunde-se nas principais teorias que fundamentam a compreensão do desenvolvimento de pessoas com deficiência, desde perspectivas clássicas até contemporâneas.',
     modules: [{
       id: 'mod-trilha4-0',
-      title: 'Fundamentos Teóricos do Desenvolvimento na Deficiência',
+      title: 'Fundamentos Teóricos do Desenvolvimento em Pessoas com Deficiência',
       order: 4,
       lessons: module4Lessons,
       exercises: module4Exercises,
@@ -168,7 +168,7 @@ export const mockRoadmapData: RoadmapStep[] = [
     description: 'Explore temas de pesquisa, métodos de coleta e análise de dados (qualitativos, quantitativos e mistos), e as considerações éticas envolvidas na investigação científica sobre deficiência.',
     modules: [{
       id: 'mod-trilha7-0',
-      title: 'Pesquisa Científica em Deficiência: Métodos e Ética',
+      title: 'Pesquisa Científica com Pessoas com  Deficiência: Métodos e Ética',
       order: 7,
       lessons: module7Lessons,
       exercises: module7Exercises,
@@ -219,7 +219,7 @@ export const mockRoadmapData: RoadmapStep[] = [
     title: 'Debates Contemporâneos sobre Processos de Inclusão e Acessibilidade',
     order: 10,
     emoji: '🌈', 
-    description: 'Participe de debates atuais sobre inclusão, abordando temas como desenho universal, neurodivergência, tecnologias assistivas e deficiências ocultas.',
+    description: 'Entenda os debates atuais sobre inclusão, abordando temas como desenho universal, neurodivergência, tecnologias assistivas e deficiências ocultas.',
     modules: [{
       id: 'mod-trilha10-0',
       title: 'Temas Emergentes em Inclusão, Acessibilidade e Neurodiversidade',
@@ -255,7 +255,7 @@ export const mockRoadmapData: RoadmapStep[] = [
     title: 'Envelhecimento Humano e a Pessoa Idosa com Deficiência: Funcionalidade, Autonomia e Qualidade de Vida',
     order: 12,
     emoji: '🧓🏽', 
-    description: 'Aborde o envelhecimento humano, funcionalidade, autonomia, qualidade de vida de pessoas idosas (incluindo aquelas com deficiência) e estratégias de combate ao etarismo.',
+    description: 'Aborda o envelhecimento humano, funcionalidade, autonomia, qualidade de vida de pessoas idosas (incluindo aquelas com deficiência) e estratégias de combate ao etarismo.',
     modules: [{
       id: 'mod-trilha12-0',
       title: 'Envelhecimento, Deficiência, Direitos e Combate ao Etarismo',
